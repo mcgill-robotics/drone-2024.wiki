@@ -1,3 +1,0 @@
-Welcome to the drone_2024 wiki!
-
-Things will be added here...
