@@ -1,0 +1,1 @@
+https://pyimagesearch.com/2018/08/15/how-to-install-opencv-4-on-ubuntu/
